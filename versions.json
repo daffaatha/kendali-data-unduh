@@ -1,0 +1,20 @@
+{
+ "versions": [
+  {
+   "version": "0.2.14",
+   "date": "2026-12-05T16:29:08Z",
+   "size": 137210290,
+   "notes": "Foto tiap barang; Input penjualan dari foto (beta); Atur Kategori; hapus backup; penggeser halaman; hak update Lifetime 1 tahun; perbaikan tombol WhatsApp; masa tenggang 7 hari.",
+   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.14/KendaliData_0.2.14_x64-setup.exe",
+   "sha256": "2bca290b2f45aea3d285534beda9fce84469ac65150cf4d9916359113cc33d94"
+  },
+  {
+   "version": "0.2.13",
+   "date": "2026-12-05T13:09:34Z",
+   "size": 40661742,
+   "notes": "Tombol Ubah Barang di Kartu Stok; Penggantian Barang: pilih barang dari daftar (kode terisi otomatis).",
+   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.13/KendaliData_0.2.13_x64-setup.exe",
+   "sha256": "dd7d010aab5fa172acedfff654c2a49fc6d97f6269795a242f3c5cd106badd33"
+  }
+ ]
+}

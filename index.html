@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unduh Kendali Data</title>
+<meta name="description" content="Kendali Data: aplikasi Windows untuk kepala toko. Rekap penjualan, kontrol stok, biaya, dan laporan laba rugi. Data tetap di komputer Anda.">
+<style>
+:root{--bg:#E6EBF2;--card:#fff;--line:#C0CBDA;--ink:#14213D;--ink2:#4A5A73;--brand:#2563EB;--brand-d:#1E4FC4;--head:#EAF0F7;--warn-bg:#FFF6E6;--warn-line:#EBCFA8;--ok:#1F7A4D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+header{background:#fff;border-bottom:2px solid var(--line);padding:14px 20px}
+header b{font-size:18px}
+main{max-width:880px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-top:4px solid #9DB8E8;border-radius:12px;padding:20px}
+.card.g{border-top-color:#9AD3B8}.card.y{border-top-color:#EBC585}.card.p{border-top-color:#BDB2E8}
+h1{margin:0 0 6px;font-size:28px}h2{margin:0 0 10px;font-size:19px}
+p{margin:6px 0}.muted{color:var(--ink2);font-size:14px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:10px;border:2px solid var(--brand)}
+.btn:hover{background:var(--brand-d)}
+.btn.o{background:#fff;color:var(--ink);border-color:var(--line)}.btn.o:hover{background:var(--head)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+ol,ul{margin:8px 0 0;padding-left:22px}li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:var(--head);text-align:left;padding:9px 10px}td{padding:9px 10px;border-top:2px solid #D9E1EB;vertical-align:top}
+.banner{background:var(--warn-bg);border:2px solid var(--warn-line);border-radius:10px;padding:10px 14px;font-size:14px}
+details summary{cursor:pointer;font-weight:600}
+code{background:var(--head);padding:1px 6px;border-radius:5px;word-break:break-all}
+footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
+</style>
+</head>
+<body>
+<header><b>Kendali Data</b> &nbsp;<span class="muted">oleh Vantra</span></header>
+<main>
+  <section class="card">
+    <h1>Unduh Kendali Data</h1>
+    <p>Aplikasi Windows untuk kepala toko: rekap penjualan, kontrol stok, biaya, dan laporan laba rugi. Berjalan tanpa internet, dan data toko Anda tetap di komputer Anda.</p>
+    <div id="terbaru"><p class="muted">Memuat versi terbaru...</p></div>
+  </section>
+
+  <section class="card g">
+    <h2>Cara memasang</h2>
+    <ol>
+      <li>Unduh installer lalu buka berkasnya. Perlu Windows 10 atau 11 (64-bit).</li>
+      <li>Bila Windows menampilkan peringatan biru <b>"Windows protected your PC"</b>, klik <b>Informasi lebih lanjut</b>, lalu <b>Tetap jalankan</b>. Peringatan ini muncul karena aplikasi baru dan belum memiliki tanda tangan digital berbayar.</li>
+      <li>Ikuti petunjuk pemasangan, lalu buka <b>Kendali Data</b>.</li>
+      <li>Saat pertama dibuka, aplikasi menampilkan <b>Kode Perangkat</b>. Kirim kode itu ke kami lewat WhatsApp untuk mendapat token aktivasi, lalu tempel di Pengaturan, kartu Lisensi.</li>
+    </ol>
+    <div class="row">
+      <a class="btn o" id="wa" href="#" rel="noopener">Minta token aktivasi via WhatsApp</a>
+    </div>
+    <p class="muted">Ada uji coba gratis 3, 5, atau 7 hari. Tanyakan lewat WhatsApp.</p>
+  </section>
+
+  <section class="card p">
+    <h2>Privasi singkat</h2>
+    <ul>
+      <li>Data penjualan, stok, dan biaya <b>tidak pernah dikirim</b> ke server kami.</li>
+      <li>Koneksi internet hanya untuk memeriksa pembaruan versi.</li>
+      <li>Aktivasi dilakukan manual lewat Kode Perangkat dan token.</li>
+    </ul>
+  </section>
+
+  <section class="card y">
+    <h2>Versi sebelumnya</h2>
+    <div class="banner">Aplikasi lama bisa gagal membuka data yang sudah dibuat versi lebih baru. Pasang versi lama hanya di komputer baru, atau setelah memulihkan backup dari versi itu. Bila ragu, pakai versi terbaru.</div>
+    <div id="daftar" style="margin-top:12px"><p class="muted">Memuat daftar versi...</p></div>
+  </section>
+</main>
+<footer>&copy; 2026 Vantra &middot; Kendali Data</footer>
+<script>
+var WA='628997194242';
+document.getElementById('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Halo, saya ingin mengaktifkan Kendali Data.\n\nNama: \nNama toko: \nKode Perangkat: ');
+function ukuran(b){return (b/1048576).toFixed(0)+' MB'}
+function tgl(s){return new Date(s).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+fetch('versions.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+  var v=d.versions;if(!v.length)throw 0;var t=v[0];
+  document.getElementById('terbaru').innerHTML=
+    '<div class="row"><a class="btn" href="'+esc(t.url)+'">Unduh versi '+esc(t.version)+' ('+ukuran(t.size)+')</a></div>'+
+    '<p class="muted">Rilis '+tgl(t.date)+(t.notes?' &middot; '+esc(t.notes):'')+'</p>'+
+    '<p class="muted">Sidik jari berkas (SHA-256): <code>'+esc(t.sha256||'-')+'</code></p>';
+  document.getElementById('daftar').innerHTML='<table><tr><th>Versi</th><th>Tanggal</th><th>Isi</th><th></th></tr>'+
+    v.map(function(x){return '<tr><td><b>'+esc(x.version)+'</b></td><td>'+tgl(x.date)+'</td><td>'+esc(x.notes||'')+'</td><td><a href="'+esc(x.url)+'">Unduh ('+ukuran(x.size)+')</a></td></tr>'}).join('')+'</table>';
+}).catch(function(){
+  var h='<p>Daftar versi belum bisa dimuat. Hubungi kami lewat WhatsApp.</p>';
+  document.getElementById('terbaru').innerHTML=h;document.getElementById('daftar').innerHTML=h;
+});
+</script>
+</body>
+</html>
