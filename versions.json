@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.2.15",
+   "date": "2026-12-05T17:37:52Z",
+   "size": 137229186,
+   "notes": "Banner perpanjang via WhatsApp saat langganan hampir habis; filter Nonaktif dan tombol Aktifkan di Master Barang; kartu Mulai dalam 5 menit untuk toko baru; tombol Lihat daftar barang di Input Penjualan manual.",
+   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.15/KendaliData_0.2.15_x64-setup.exe",
+   "sha256": "1b5c4ac28395754ef2e586102b8ceefdf2a387c8a3b922164e6559bf7b5fc4d5"
+  },
+  {
    "version": "0.2.14",
    "date": "2026-12-05T16:29:08Z",
    "size": 137210290,
