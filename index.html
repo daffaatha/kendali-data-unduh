@@ -4,33 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unduh Kendali Data</title>
+<script>var t=null;try{t=localStorage.getItem('tema')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;</script>
 <meta name="description" content="Kendali Data: aplikasi Windows untuk kepala toko. Rekap penjualan, kontrol stok, biaya, dan laporan laba rugi. Data tetap di komputer Anda.">
 <style>
-:root{--bg:#E6EBF2;--card:#fff;--line:#C0CBDA;--ink:#14213D;--ink2:#4A5A73;--brand:#2563EB;--brand-d:#1E4FC4;--head:#EAF0F7;--warn-bg:#FFF6E6;--warn-line:#EBCFA8;--ok:#1F7A4D}
+:root{color-scheme:light;--hdr:#fff;--accent:#9DB8E8;--accentg:#9AD3B8;--accenty:#EBC585;--accentp:#BDB2E8;--rowl:#D9E1EB;--bg:#E6EBF2;--card:#fff;--line:#C0CBDA;--ink:#14213D;--ink2:#4A5A73;--brand:#2563EB;--brand-d:#1E4FC4;--head:#EAF0F7;--warn-bg:#FFF6E6;--warn-line:#EBCFA8;--ok:#1F7A4D}
+:root[data-theme=dark]{color-scheme:dark;--hdr:#1b212b;--accent:#4a6aa8;--accentg:#3f8a69;--accenty:#9a7a3a;--accentp:#7a6ab0;--rowl:#2b3442;--bg:#12161d;--card:#1b212b;--line:#343e4d;--ink:#e6eaf0;--ink2:#a3afc0;--brand:#3b72e6;--brand-d:#2f5fc8;--head:#232b37;--warn-bg:#33291a;--warn-line:#5c4724;--ok:#8fe0b1}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
-header{background:#fff;border-bottom:2px solid var(--line);padding:14px 20px}
+header{display:flex;align-items:center;gap:12px;background:var(--hdr);border-bottom:2px solid var(--line);padding:14px 20px}
 header b{font-size:18px}
 main{max-width:880px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:18px}
-.card{background:var(--card);border:2px solid var(--line);border-top:4px solid #9DB8E8;border-radius:12px;padding:20px}
-.card.g{border-top-color:#9AD3B8}.card.y{border-top-color:#EBC585}.card.p{border-top-color:#BDB2E8}
+.card{background:var(--card);border:2px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:20px}
+.card.g{border-top-color:var(--accentg)}.card.y{border-top-color:var(--accenty)}.card.p{border-top-color:var(--accentp)}
 h1{margin:0 0 6px;font-size:28px}h2{margin:0 0 10px;font-size:19px}
 p{margin:6px 0}.muted{color:var(--ink2);font-size:14px}
 .btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:10px;border:2px solid var(--brand)}
 .btn:hover{background:var(--brand-d)}
-.btn.o{background:#fff;color:var(--ink);border-color:var(--line)}.btn.o:hover{background:var(--head)}
+.btn.o{background:var(--card);color:var(--ink);border-color:var(--line)}.btn.o:hover{background:var(--head)}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
 ol,ul{margin:8px 0 0;padding-left:22px}li{margin:5px 0}
 table{width:100%;border-collapse:collapse;font-size:14px}
-th{background:var(--head);text-align:left;padding:9px 10px}td{padding:9px 10px;border-top:2px solid #D9E1EB;vertical-align:top}
+th{background:var(--head);text-align:left;padding:9px 10px}td{padding:9px 10px;border-top:2px solid var(--rowl);vertical-align:top}
 .banner{background:var(--warn-bg);border:2px solid var(--warn-line);border-radius:10px;padding:10px 14px;font-size:14px}
 details summary{cursor:pointer;font-weight:600}
 code{background:var(--head);padding:1px 6px;border-radius:5px;word-break:break-all}
+#tema{margin-left:auto;font:inherit;font-size:14px;font-weight:600;padding:7px 12px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
 footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
 </style>
 </head>
 <body>
-<header><b>Kendali Data</b> &nbsp;<span class="muted">oleh Vantra</span></header>
+<header><b>Kendali Data</b> &nbsp;<span class="muted">oleh Vantra</span><button type="button" id="tema">Mode gelap</button></header>
 <main>
   <section class="card">
     <h1>Unduh Kendali Data</h1>
@@ -69,6 +72,9 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
 </main>
 <footer>&copy; 2026 Vantra &middot; Kendali Data</footer>
 <script>
+function labelTema(){document.getElementById('tema').textContent=document.documentElement.dataset.theme==='dark'?'Mode terang':'Mode gelap'}
+document.getElementById('tema').onclick=function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}labelTema()};
+labelTema();
 var WA='628997194242';
 document.getElementById('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Halo, saya ingin mengaktifkan Kendali Data.\n\nNama: \nNama toko: \nKode Perangkat: ');
 function ukuran(b){return (b/1048576).toFixed(0)+' MB'}
