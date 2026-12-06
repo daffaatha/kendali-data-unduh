@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unduh Kendali Data</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <script>var t=null;try{t=localStorage.getItem('tema')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;</script>
 <meta name="description" content="Kendali Data: aplikasi Windows untuk kepala toko. Rekap penjualan, kontrol stok, biaya, dan laporan laba rugi. Data tetap di komputer Anda.">
 <style>
@@ -11,8 +12,8 @@
 :root[data-theme=dark]{color-scheme:dark;--hdr:#1b212b;--accent:#4a6aa8;--accentg:#3f8a69;--accenty:#9a7a3a;--accentp:#7a6ab0;--rowl:#2b3442;--bg:#12161d;--card:#1b212b;--line:#343e4d;--ink:#e6eaf0;--ink2:#a3afc0;--brand:#3b72e6;--brand-d:#2f5fc8;--head:#232b37;--warn-bg:#33291a;--warn-line:#5c4724;--ok:#8fe0b1}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
-header{display:flex;align-items:center;gap:12px;background:var(--hdr);border-bottom:2px solid var(--line);padding:14px 20px}
-header b{font-size:18px}
+header{display:flex;align-items:center;gap:12px;background:#0B1727;border-bottom:2px solid var(--line);padding:14px 20px}
+header img{width:40px;height:40px;border-radius:9px;display:block}.judul{color:#F9CA7C;font-weight:700;font-size:19px;letter-spacing:.2px}
 main{max-width:880px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:18px}
 .card{background:var(--card);border:2px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:20px}
 .card.g{border-top-color:var(--accentg)}.card.y{border-top-color:var(--accenty)}.card.p{border-top-color:var(--accentp)}
@@ -33,7 +34,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
 </style>
 </head>
 <body>
-<header><b>Kendali Data</b> &nbsp;<span class="muted">oleh Vantra</span><button type="button" id="tema">Mode gelap</button></header>
+<header><img src="logo.png" alt="Logo Kendali Data" width="40" height="40"><span class="judul">Kendali Data &middot; oleh Vantra</span><button type="button" id="tema">Mode gelap</button></header>
 <main>
   <section class="card">
     <h1>Unduh Kendali Data</h1>
@@ -45,10 +46,11 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
     <h2>Cara memasang</h2>
     <ol>
       <li>Unduh installer lalu buka berkasnya. Perlu Windows 10 atau 11 (64-bit).</li>
-      <li>Bila Windows menampilkan peringatan biru <b>"Windows protected your PC"</b>, klik <b>Informasi lebih lanjut</b>, lalu <b>Tetap jalankan</b>. Peringatan ini muncul karena aplikasi baru dan belum memiliki tanda tangan digital berbayar.</li>
+      <li>Bila Windows menampilkan peringatan biru <b>"Windows protected your PC"</b>, klik <b>Informasi lebih lanjut</b>, lalu <b>Tetap jalankan</b>.</li>
       <li>Ikuti petunjuk pemasangan, lalu buka <b>Kendali Data</b>.</li>
       <li>Saat pertama dibuka, aplikasi menampilkan <b>Kode Perangkat</b>. Kirim kode itu ke kami lewat WhatsApp untuk mendapat token aktivasi, lalu tempel di Pengaturan, kartu Lisensi.</li>
     </ol>
+    <div class="banner" style="margin-top:12px"><b>Kenapa ada peringatan itu?</b> Windows memberi peringatan pada setiap aplikasi baru yang belum banyak diunduh dan belum memakai tanda tangan digital berbayar. Itu bukan tanda ada virus. Aplikasi ini bekerja tanpa internet, tidak mengirim data penjualan Anda ke mana pun, dan berkas yang Anda unduh bisa dicocokkan dengan sidik jari (SHA-256) di atas.</div>
     <div class="row">
       <a class="btn o" id="wa" href="#" rel="noopener">Minta token aktivasi via WhatsApp</a>
     </div>
