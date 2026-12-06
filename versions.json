@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.2.16",
+   "date": "2026-12-06T14:37:40Z",
+   "size": 137223451,
+   "notes": "Format Excel seragam (penjualan, barang masuk, master), pemasok pilihan, subsidi nomor terdaftar, laporan A4 tegak",
+   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.16/KendaliData_0.2.16_x64-setup.exe",
+   "sha256": "44abf91733f518cabae09979f00c776d3551fba539eb314912951627e2688133"
+  },
+  {
    "version": "0.2.15",
    "date": "2026-12-05T17:37:52Z",
    "size": 137229186,
