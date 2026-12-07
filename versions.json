@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.2.19",
+   "date": "2026-12-07T08:02:14Z",
+   "size": 137266018,
+   "notes": "Shift dan nama kasir sejajar horizontal di Tutup Kas; kode barang subsidi bawaan lama otomatis diganti menjadi SUB-BRG-001 dst.",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.19/KendaliData_0.2.19_x64-setup.exe",
+   "sha256": "51cacdddb5722dc19cebb535651e39b207ff871eeed419f81a532e98196f9961"
+  },
+  {
    "version": "0.2.18",
    "date": "2026-12-07T07:21:15Z",
    "size": 137252130,
