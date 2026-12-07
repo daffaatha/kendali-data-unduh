@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.2.17",
+   "date": "2026-12-07T03:36:45Z",
+   "size": 137250016,
+   "notes": "Tombol dan isian seragam, dialog kalender, tombol berwarna, Excel berjudul dan berwarna, pendapatan subsidi dan non-subsidi dipisah, grafik tren lebih jelas, shift dan nama kasir di Tutup Kas",
+   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.17/KendaliData_0.2.17_x64-setup.exe",
+   "sha256": "eaeb873a2f265ba6a378b27701c7eb3d68b487d064b0117c9b26dc097aa7270f"
+  },
+  {
    "version": "0.2.16",
    "date": "2026-12-06T16:42:38Z",
    "size": 137233504,
