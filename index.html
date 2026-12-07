@@ -45,9 +45,9 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
   <section class="card g">
     <h2>Cara memasang</h2>
     <ol>
-      <li>Unduh installer lalu buka berkasnya. Perlu Windows 10 atau 11 (64-bit).</li>
-      <li>Bila Windows menampilkan peringatan biru <b>"Windows protected your PC"</b>, klik <b>Informasi lebih lanjut</b>, lalu <b>Tetap jalankan</b>.</li>
-      <li>Ikuti petunjuk pemasangan, lalu buka <b>Kendali Data</b>.</li>
+      <li>Klik berkas installer <code>KendaliData_&lt;versi&gt;_x64-setup.exe</code> yang sudah terunduh. Perlu Windows 10 atau 11 (64-bit).</li>
+      <li>Jika muncul peringatan biru <b>"Windows protected your PC"</b> (di Windows berbahasa Indonesia: <b>"Windows melindungi PC Anda"</b>), klik tulisan kecil <b>More info</b> (<b>Informasi selengkapnya</b>), lalu klik tombol <b>Run anyway</b> (<b>Tetap jalankan</b>).</li>
+      <li>Ikuti proses instalasi hingga selesai, lalu buka <b>Kendali Data</b>.</li>
       <li>Saat pertama dibuka, aplikasi menampilkan <b>Kode Perangkat</b>. Kirim kode itu ke kami lewat WhatsApp untuk mendapat token aktivasi, lalu tempel di Pengaturan, kartu Lisensi.</li>
     </ol>
     <div class="banner" style="margin-top:12px"><b>Kenapa ada peringatan itu?</b> Windows memberi peringatan pada setiap aplikasi baru yang belum banyak diunduh dan belum memakai tanda tangan digital berbayar. Itu bukan tanda ada virus. Aplikasi ini bekerja tanpa internet, tidak mengirim data penjualan Anda ke mana pun, dan berkas yang Anda unduh bisa dicocokkan dengan sidik jari (SHA-256) di atas.</div>
@@ -72,7 +72,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 16px 32px}
     <div id="daftar" style="margin-top:12px"><p class="muted">Memuat daftar versi...</p></div>
   </section>
 </main>
-<footer>&copy; 2026 Vantra &middot; Kendali Data</footer>
+<footer><a href="https://vantra-id.github.io/vantra-web/">Vantra</a> &middot; <a href="mailto:vantra.apps@gmail.com">vantra.apps@gmail.com</a> &middot; &copy; 2026 Vantra &middot; Kendali Data</footer>
 <script>
 function labelTema(){document.getElementById('tema').textContent=document.documentElement.dataset.theme==='dark'?'Mode terang':'Mode gelap'}
 document.getElementById('tema').onclick=function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}labelTema()};
