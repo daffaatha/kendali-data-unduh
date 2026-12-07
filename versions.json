@@ -1,11 +1,19 @@
 {
  "versions": [
   {
+   "version": "0.2.18",
+   "date": "2026-12-07T07:21:15Z",
+   "size": 137252130,
+   "notes": "Kode barang otomatis BRG-/SUB-BRG-, batas beli rapi, shift dan kasir di samping tanggal tutup kas, logo PDF sejajar nama toko, kolom Total dan Tanggal Penjualan per baris (Excel, ketik manual, foto). Alamat pembaruan pindah ke Vantra.",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.18/KendaliData_0.2.18_x64-setup.exe",
+   "sha256": "9cf540faab7cd9e786c96eb4cb8c242830deae7efa52b5c314de23d7853207e3"
+  },
+  {
    "version": "0.2.17",
    "date": "2026-12-07T03:36:45Z",
    "size": 137250016,
    "notes": "Tombol dan isian seragam, dialog kalender, tombol berwarna, Excel berjudul dan berwarna, pendapatan subsidi dan non-subsidi dipisah, grafik tren lebih jelas, shift dan nama kasir di Tutup Kas",
-   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.17/KendaliData_0.2.17_x64-setup.exe",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.17/KendaliData_0.2.17_x64-setup.exe",
    "sha256": "eaeb873a2f265ba6a378b27701c7eb3d68b487d064b0117c9b26dc097aa7270f"
   },
   {
@@ -13,7 +21,7 @@
    "date": "2026-12-06T16:42:38Z",
    "size": 137233504,
    "notes": "Format Excel seragam, pemasok pilihan, subsidi nomor terdaftar, laporan A4 tegak, shift dan nama kasir di Tutup Kas",
-   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.16/KendaliData_0.2.16_x64-setup.exe",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.16/KendaliData_0.2.16_x64-setup.exe",
    "sha256": "c379c041eaee7c1610d38ea8e03302e852027ae16a1676048c2488a951004cf3"
   },
   {
@@ -21,7 +29,7 @@
    "date": "2026-12-05T17:37:52Z",
    "size": 137229186,
    "notes": "Banner perpanjang via WhatsApp saat langganan hampir habis; filter Nonaktif dan tombol Aktifkan di Master Barang; kartu Mulai dalam 5 menit untuk toko baru; tombol Lihat daftar barang di Input Penjualan manual.",
-   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.15/KendaliData_0.2.15_x64-setup.exe",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.15/KendaliData_0.2.15_x64-setup.exe",
    "sha256": "1b5c4ac28395754ef2e586102b8ceefdf2a387c8a3b922164e6559bf7b5fc4d5"
   },
   {
@@ -29,7 +37,7 @@
    "date": "2026-12-05T16:29:08Z",
    "size": 137210290,
    "notes": "Foto tiap barang; Input penjualan dari foto (beta); Atur Kategori; hapus backup; penggeser halaman; hak update Lifetime 1 tahun; perbaikan tombol WhatsApp; masa tenggang 7 hari.",
-   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.14/KendaliData_0.2.14_x64-setup.exe",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.14/KendaliData_0.2.14_x64-setup.exe",
    "sha256": "2bca290b2f45aea3d285534beda9fce84469ac65150cf4d9916359113cc33d94"
   },
   {
@@ -37,7 +45,7 @@
    "date": "2026-12-05T13:09:34Z",
    "size": 40661742,
    "notes": "Tombol Ubah Barang di Kartu Stok; Penggantian Barang: pilih barang dari daftar (kode terisi otomatis).",
-   "url": "https://github.com/daffaatha/kendali-data-rilis/releases/download/v0.2.13/KendaliData_0.2.13_x64-setup.exe",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.13/KendaliData_0.2.13_x64-setup.exe",
    "sha256": "dd7d010aab5fa172acedfff654c2a49fc6d97f6269795a242f3c5cd106badd33"
   }
  ]
