@@ -1,6 +1,14 @@
 {
  "versions": [
   {
+   "version": "0.2.20",
+   "date": "2026-12-08T03:47:12Z",
+   "size": 137266004,
+   "notes": "Laporan Detail per Barang di dalam aplikasi: tabel Harian, Bulanan, Tahunan per barang (bisa dicari) dan unduh Excel 3 sheet.",
+   "url": "https://github.com/vantra-id/kendali-data-rilis/releases/download/v0.2.20/KendaliData_0.2.20_x64-setup.exe",
+   "sha256": "4308ed5d608fd0f3ce89cc5effdd3a6beef82e8505d92963fa18976ac8432b0e"
+  },
+  {
    "version": "0.2.19",
    "date": "2026-12-07T08:02:14Z",
    "size": 137266018,
